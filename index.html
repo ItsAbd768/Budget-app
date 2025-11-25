@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css">
+    <title>Budget App</title>
+</head>
+<body>
+    <div class="container">
+       
+        <h2 class="main_heading">Budget App</h2>
+        <div class="forms">
+            <div class="budget_form form">
+                <h3>Budget Form</h3>
+                <form>
+                    <div>
+                        <label for="budget_title">
+                            <input type="text" id="budget_title" class="input_field" placeholder="Enter Budget Title">
+                        </label>
+                    </div>
+                    <div>
+                        <label for="budget_amount">
+                            <input type="number" id="budget_amount" class="input_field" placeholder="Enter Budget Amount">
+                        </label>
+                    </div>
+                    <button class="submit_btn" id="budget_submit">Add</button>
+                </form>
+            </div>
+            <div class="expense_form form">
+                <h3>Expense Form</h3>
+                <form>
+                    <div>
+                        <label for="expense_title">
+                            <input type="number" id="expense_title" class="input_field" placeholder="Enter Expense Title">
+                        </label>
+                    </div>
+                    <div>
+                        <label for="expense_amount">
+                            <input type="number" id="expense_amount" class="input_field" placeholder="Enter Expense Amount">
+                        </label>
+                    </div>
+                    <button class="submit_btn" id="budget_submit">Add</button>
+                </form>
+            </div>
+        </div>
+         <div class="outputs">
+            <div class="outputs_div">
+                <div class="budget_output output_display">
+                    <h3>Budget</h3>
+                    <i class="fa-solid fa-money-bill-1 icons"></i>
+                    <div id="budget_list">$0</div>
+
+                </div>
+                <div class="expense_output output_display">
+                    <h3>Expense</h3>
+                    <i class="fa-solid fa-wallet icons"></i>
+                    <div id="expense_list">$0</div>
+                </div>
+                <div class="balance_output output_display">
+                    <h3>Balance</h3>
+                    <i class="fa-solid fa-money-check icons"></i>
+                    <div id="balance_display">$0</div>
+                </div>
+            </div>
+            <div class="expense_list">
+                <h4 class="expenses">EXPENSE LIST</h4>
+                <div class="expense">
+                    <div class="expense_header">
+                        <span>Expense Name</span>
+                        <span>Expense Amount</span>
+                    </div>
+                    <ul id="expense_items">
+                        <li class="expense_item">
+                            <span class="expense_name">Sample Expense</span> 
+                            <span class="expense_value">$0</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="budget_list">
+                <h4 class="budgets">BUDGET LIST</h4>
+                 <div class="budget">
+                    <div class="budget_header">
+                        <span>Budget Name</span>
+                        <span>Budget Amount</span>
+                    </div>
+                    <ul id="budget_items">
+                        <li class="budget_item">
+                            <span class="budget_name">Sample Budget</span> 
+                            <span class="budget_value">$999</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

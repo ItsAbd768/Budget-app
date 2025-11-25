@@ -1,0 +1,126 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+.container{
+    max-width: 1000px;
+    margin:0 auto;
+    padding: 50px 0px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.main_heading{
+    width: 100%;
+    margin-bottom: 20px;
+}
+.input_field{
+    width:90%;
+    margin: 5px 0px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+.submit_btn{
+    width:70%;
+    margin: 5px 0px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+.forms{
+    width: 40%;
+}
+.forms .form{
+    margin-bottom: 20px;
+    /* border: 1px solid #000; */
+    border: 1px solid #00000042;
+    padding: 30px 15px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 15px #ff070740;
+}
+
+.outputs{
+    border-radius: 5px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #00000042;
+    padding: 30px 15px;
+    padding-bottom: 20px;
+    width: 50%;
+    
+}
+.outputs_div{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.output_display{
+    height: fit-content;
+    width: 30%;
+    text-align: center;
+}
+.budget_output.output_display{
+    color: yellowgreen;
+}
+.expense_output.output_display{
+    color: red;
+}
+.balance_output.output_display{
+    color: blue;
+}
+.icons{
+    font-size: 40px;
+    color: rgb(0, 28, 189);
+    margin: 10px 0px;
+}
+.expense_list{
+    width: 100%;
+    margin-top: 20px;
+}
+.expenses{
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+.expense_header{
+    border-bottom: 2px solid #000;
+    padding-top: 15px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.expense_item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.budget_list{
+    width: 100%;
+    margin-top: 20px;
+}
+.budgets{
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+.budget_header{
+    border-bottom: 2px solid #000;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.budget_item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 10px;
+}
